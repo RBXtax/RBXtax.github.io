@@ -7,13 +7,13 @@
 var left_url = [
     'https://rbxdepot.com/',
     'https://discord.gg/AcEUNzS2x3',
-    'https://discord.gg/murderx',
+    'https://murdex.net/',
 
 ]
 var right_url = [
     'https://discord.gg/bA38kJaJHk',
     'https://discord.gg/AcEUNzS2x3',
-    'https://discord.gg/murderx',
+    'https://murdex.net/',
 
 ]
 var num_left_banners = 3
